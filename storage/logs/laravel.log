@@ -1,0 +1,26 @@
+[2026-06-11 17:09:07] local.ERROR: The C:\Users\ACER\Documents\zyekh-abdul\dummyprojects\laravel-12-microservices\bootstrap\cache directory must be present and writable. {"exception":"[object] (Exception(code: 0): The C:\\Users\\ACER\\Documents\\zyekh-abdul\\dummyprojects\\laravel-12-microservices\\bootstrap\\cache directory must be present and writable. at C:/Users/ACER/Documents/zyekh-abdul/dummyprojects/laravel-12-microservices/vendor/laravel/framework/src/Illuminate/Foundation/PackageManifest.php:179)
+[stacktrace]
+#0 C:/Users/ACER/Documents/zyekh-abdul/dummyprojects/laravel-12-microservices/vendor/laravel/framework/src/Illuminate/Foundation/PackageManifest.php(132): Illuminate/Foundation/PackageManifest->write()
+#1 C:/Users/ACER/Documents/zyekh-abdul/dummyprojects/laravel-12-microservices/vendor/laravel/framework/src/Illuminate/Foundation/PackageManifest.php(108): Illuminate/Foundation/PackageManifest->build()
+#2 C:/Users/ACER/Documents/zyekh-abdul/dummyprojects/laravel-12-microservices/vendor/laravel/framework/src/Illuminate/Foundation/PackageManifest.php(90): Illuminate/Foundation/PackageManifest->getManifest()
+#3 C:/Users/ACER/Documents/zyekh-abdul/dummyprojects/laravel-12-microservices/vendor/laravel/framework/src/Illuminate/Foundation/PackageManifest.php(79): Illuminate/Foundation/PackageManifest->config()
+#4 C:/Users/ACER/Documents/zyekh-abdul/dummyprojects/laravel-12-microservices/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/RegisterFacades.php(26): Illuminate/Foundation/PackageManifest->aliases()
+#5 C:/Users/ACER/Documents/zyekh-abdul/dummyprojects/laravel-12-microservices/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(342): Illuminate/Foundation/Bootstrap/RegisterFacades->bootstrap()
+#6 C:/Users/ACER/Documents/zyekh-abdul/dummyprojects/laravel-12-microservices/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(494): Illuminate/Foundation/Application->bootstrapWith()
+#7 C:/Users/ACER/Documents/zyekh-abdul/dummyprojects/laravel-12-microservices/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(196): Illuminate/Foundation/Console/Kernel->bootstrap()
+#8 C:/Users/ACER/Documents/zyekh-abdul/dummyprojects/laravel-12-microservices/artisan(34): Illuminate/Foundation/Console/Kernel->handle()
+#9 {main}
+"} 
+[2026-06-11 17:09:32] local.ERROR: The C:\Users\ACER\Documents\zyekh-abdul\dummyprojects\laravel-12-microservices\bootstrap\cache directory must be present and writable. {"exception":"[object] (Exception(code: 0): The C:\\Users\\ACER\\Documents\\zyekh-abdul\\dummyprojects\\laravel-12-microservices\\bootstrap\\cache directory must be present and writable. at C:/Users/ACER/Documents/zyekh-abdul/dummyprojects/laravel-12-microservices/vendor/laravel/framework/src/Illuminate/Foundation/PackageManifest.php:179)
+[stacktrace]
+#0 C:/Users/ACER/Documents/zyekh-abdul/dummyprojects/laravel-12-microservices/vendor/laravel/framework/src/Illuminate/Foundation/PackageManifest.php(132): Illuminate/Foundation/PackageManifest->write()
+#1 C:/Users/ACER/Documents/zyekh-abdul/dummyprojects/laravel-12-microservices/vendor/laravel/framework/src/Illuminate/Foundation/PackageManifest.php(108): Illuminate/Foundation/PackageManifest->build()
+#2 C:/Users/ACER/Documents/zyekh-abdul/dummyprojects/laravel-12-microservices/vendor/laravel/framework/src/Illuminate/Foundation/PackageManifest.php(90): Illuminate/Foundation/PackageManifest->getManifest()
+#3 C:/Users/ACER/Documents/zyekh-abdul/dummyprojects/laravel-12-microservices/vendor/laravel/framework/src/Illuminate/Foundation/PackageManifest.php(79): Illuminate/Foundation/PackageManifest->config()
+#4 C:/Users/ACER/Documents/zyekh-abdul/dummyprojects/laravel-12-microservices/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/RegisterFacades.php(26): Illuminate/Foundation/PackageManifest->aliases()
+#5 C:/Users/ACER/Documents/zyekh-abdul/dummyprojects/laravel-12-microservices/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(342): Illuminate/Foundation/Bootstrap/RegisterFacades->bootstrap()
+#6 C:/Users/ACER/Documents/zyekh-abdul/dummyprojects/laravel-12-microservices/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(494): Illuminate/Foundation/Application->bootstrapWith()
+#7 C:/Users/ACER/Documents/zyekh-abdul/dummyprojects/laravel-12-microservices/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(196): Illuminate/Foundation/Console/Kernel->bootstrap()
+#8 C:/Users/ACER/Documents/zyekh-abdul/dummyprojects/laravel-12-microservices/artisan(34): Illuminate/Foundation/Console/Kernel->handle()
+#9 {main}
+"} 
